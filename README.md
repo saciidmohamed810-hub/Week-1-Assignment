@@ -2,7 +2,7 @@ My First Page
 
 A simple personal webpage built with HTML as part of the Power Learn Project software development course.
 
-Live URL: https://yourusername.github.io/plp-webdev-week1/
+Live URL: https://github.com/saciidmohamed810-hub/Week-1-Assignment.git
 
 What I learned
 
